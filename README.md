@@ -40,7 +40,7 @@ Ce portfolio présente plusieurs travaux pratiques réalisés en environnement d
 ### 2. Administration à distance avec SSH
 
 - Configuration de l'accès SSH à un serveur Debian.
-- Connexion à distance depuis Windows 11 avec PowerShell.
+- Test de connexion SSH en local avec un compte utilisateur nominatif.
 - Vérification de la connectivité réseau.
 - Administration du serveur en ligne de commande.
 
@@ -73,7 +73,6 @@ Ces travaux pratiques m'ont permis de développer mes compétences en administra
 
 Ils constituent une première expérience pratique dans le cadre de ma reconversion vers l'administration systèmes et réseaux.
 
-## Documentation
 
 
 ## Captures d'écran des réalisations techniques
