@@ -75,4 +75,62 @@ Ils constituent une première expérience pratique dans le cadre de ma reconvers
 
 ## Documentation
 
-Les procédures techniques et les captures d'écran disponibles seront ajoutées progressivement.
+
+## Captures d'écran des réalisations techniques
+
+### 1. Identification du système Debian
+
+Vérification de la distribution et de la version installée : Debian 13.8 (Trixie).
+
+![Version Debian](captures/debian-version.png)
+
+### 2. Vérification du service SSH
+
+Contrôle de l'état du service SSH et de son démarrage automatique.
+
+![Service SSH](captures/debian-ssh-service.png)
+
+### 3. Gestion des utilisateurs et des privilèges
+
+Configuration d'un compte utilisateur nominatif et ajout au groupe sudo.
+
+![Utilisateur sudo](captures/debian-utilisateur-sudo.png)
+
+### 4. Test de connexion SSH
+
+Validation du fonctionnement de SSH par une connexion locale avec un compte utilisateur.
+
+![Connexion SSH](captures/debian-connexion-ssh.png)
+
+### 5. Gestion des permissions Linux
+
+Vérification des permissions initiales du dossier de test.
+
+![Permissions initiales](captures/debian-permissions-initiales.png)
+
+Modification des permissions de 775 à 700 avec la commande chmod.
+
+![Modification des permissions](captures/debian-permissions-chmod.png)
+
+### 6. Gestion des propriétaires
+
+Modification du propriétaire et du groupe avec la commande chown.
+
+![Modification du propriétaire](captures/debian-permissions-chown.png)
+
+### 7. Contrôle et sécurisation des accès
+
+Vérification du refus d'accès sans privilèges administrateur et validation de l'accès avec sudo.
+
+![Contrôle des accès](captures/debian-controle-acces.png)
+
+## Résultats obtenus
+
+- Administration d'un serveur Debian 13.
+- Gestion des utilisateurs et des groupes.
+- Utilisation des privilèges sudo.
+- Vérification du fonctionnement de SSH.
+- Gestion des permissions avec chmod et chown.
+- Application du principe du moindre privilège.
+- Validation des restrictions d'accès.
+
